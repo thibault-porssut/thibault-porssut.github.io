@@ -247,6 +247,9 @@ p {
         margin-top: 0;
         margin-bottom: 12px;
     }
+    .details {
+        overflow: hidden; // keeps the text beside the floated title on wide screens
+    }
     .level-bar {
         height: 12px;
         background: $white;

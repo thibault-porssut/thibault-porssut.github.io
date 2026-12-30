@@ -8,16 +8,17 @@ sidebar:
 
     # Profile information
     name: Thibault Porssut
-    tagline: Postdoctoral Researcher
+    tagline: Senior AI Research Engineer, Robotics & Multimodal Systems
     avatar: profile.jpg  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
     # Sidebar links
     email:
-    phone: +41 76 530 30 29
+    phone:
     website: thibault-porssut.github.io #do not add http://
-    linkedin: thibault-porssut
+    linkedin: porssut
     researchgate: Thibault_Porssut
-    github: #[link to Google!](http://google.com)
+    github: thibault-porssut
+    orcid: 0000-0002-6691-1427
     gitlab:
     bitbucket:
     twitter:
@@ -30,10 +31,10 @@ sidebar:
         level: Native
 
       - idiom: English
-        level: Proficient
+        level: Fluent, C1
 
       - idiom: Italian
-        level: Basic knowledge
+        level: Elementary, A2
 
     interests:
       - item: Skiing,Swimming,Hiking
@@ -49,9 +50,15 @@ sidebar:
         link:
      
     research-interests:
-      - item: Virtual and Mixed and Augmented Reality
+      - item: Robotics and Embodied AI
 
-      - item: Neuroscience
+      - item: Vision-Language-Action Models
+
+      - item: Computer Vision and Multimodal Perception
+
+      - item: Virtual, Mixed and Augmented Reality
+
+      - item: Neuroscience and Brain-Computer Interfaces
       
       
 
@@ -60,14 +67,16 @@ sidebar:
 career-profile:
     title: Career Profile
     summary: |
-      <div style= "text-align: justify !important;"> Since I was a child, I have had a passion for Virtual Reality (VR). It all started when watching The Lawnmower Man and The Matrix. Then, the Oculus DK1 was released, and I decided that I would work in VR. Since then I have worked with XR technologies (VR, MR and AR), first during my master and then during my PhD. I’ve explored many facets of XR and related fields, including telecollaboration, interactions, animation, human behaviour, brain computer interfaces, and machine learning. The diversity of XR work makes me believe in its limitless potential. My main interest is using biofeedback and AI to implicitly personalize the users’ experience. With this approach, I dream of, one day, removing the boundary between Virtual and Reality.</div>
+      Engineer and researcher specializing in robotics, computer vision and multimodal AI, with 8 years of applied R&D experience. I develop end-to-end perception pipelines and integrate foundation models (VLA, VLM) into adaptive robotic systems. My work bridges academic research and robust, real-world proofs of concept, using ROS/ROS 2 and Python.
+
+      I came to robotics from virtual reality and neuroscience: during my PhD at EPFL, I designed a closed-loop VR system that used brain-computer interfaces and machine learning to adapt to its user in real time.
 
 education:
-    - degree: PhD Student in Doctoral School of Robotics, Control, </br>and Intelligent Systems
+    - degree: PhD in Virtual Reality and Neuroscience
       university: École Polytechnique Fédérale de Lausanne, Switzerland
-      time: 2016 - Present
+      time: 2016 - 2020
       details: |
-        Main contributions in the following fields of research:
+        Doctoral School of Robotics, Control, and Intelligent Systems. Main contributions in the following fields of research:
         - Virtual Reality
         - Neuroscience
         
@@ -97,17 +106,41 @@ education:
 
 experiences:
 
-    - role: Postdoctoral Researcher for the Immersive Interaction Group
-      time: 2020 - Present
-      company: École Polytechnique Fédérale de Lausanne, Switzerland
+    - role: Senior AI Research Engineer, Robotics & Multimodal Systems
+      time: 2025 - Present
+      company: Hi! Paris AI Cluster, France
       details: |
-        <div style="text-align: justify;"> Design a Unity application combining XR technologies (Virtual Reality (VR), Augmented Reality (AR) and Mixed Reality (MR)) to blend reality and virtual and improve users' immersion.</div>
+        - Designed a VLA-based diffusion model for TurtleBot 4 visual navigation.
+        - Implemented ROS 2 control loops and gRPC architectures for pipeline integration.
+        - Deployed custom perception algorithms, bridging Gazebo with real-world robots.
 
-    - role: Doctoral Thesis at Immersive Interaction Group, "Preventing Breaks in Embodiment in Immersive Virtual Reality."
-      time: 2016 - Present
+    - role: Applied AI Research Engineer, Robotics & Multimodal Systems
+      time: 2025
+      company: Capgemini, France
+      details: |
+        - Integrated VLA/VLM/LLM algorithms for robotic grasping (Reachy 2, Panda Franka).
+        - Built multimodal perception pipelines (vision, language, action) using ROS/ROS 2.
+        - Developed generalist robotic policies, transferring research to practical deployment.
+
+    - role: Consultant Engineer, R&D Project Manager (B-Reality)
+      time: 2021 - 2025
+      company: Capgemini Engineering, France
+      details: |
+        - Built real-time multimodal ML pipelines using EEG, motion data, and VR interaction.
+        - Coordinated technology collaborations with hospitals and academic partners.
+        - Produced end-to-end prototypes, from ML algorithms to XR applications.
+
+    - role: Postdoctoral Researcher for the Immersive Interaction Group
+      time: 2020 - 2021
       company: École Polytechnique Fédérale de Lausanne, Switzerland
       details: |
-        <div style="text-align: justify;"> Design a system combining brain-computer interface and machine learning to compute users' preferences, and adapt a Virtual Reality application in real-time. Next step will be to bring our framework to consumer.</div>
+        <div style="text-align: justify;"> Designed a Unity application combining XR technologies (Virtual Reality (VR), Augmented Reality (AR) and Mixed Reality (MR)) to blend reality and virtual and improve users' immersion.</div>
+
+    - role: PhD Researcher for the Immersive Interaction Group
+      time: 2016 - 2020
+      company: École Polytechnique Fédérale de Lausanne, Switzerland
+      details: |
+        <div style="text-align: justify;"> Thesis: "Preventing Breaks in Embodiment in Immersive Virtual Reality." Designed a system combining brain-computer interface and machine learning to compute users' preferences, and adapt a Virtual Reality application in real-time.</div>
 
     - role: Internship
       time: March 2016 - August 2016
@@ -143,18 +176,6 @@ experiencesAdditional:
       details: |
              <div style="text-align: justify;"> Working in a pair, we implemented an application for  a <a href="https://en.wikipedia.org/wiki/Cave_automatic_virtual_environment" target="_blank">CAVE</a> (Cave automatic virtual environment) and stereoscopic glasses equipped with an eye-tracking system provided by SMI. The goals were to implement a Unity plugin for the glasses and the CAVE, and to use the eye position of the user to reduce motion sickness by blurring everything but  the focus point.</div>
 
-    - role: Internship
-      time: September 2016 - December 2016
-      company: Colas, Construction Company, France
-      details: |
-                <div style="text-align: justify;"> Worked as a construction worker</div>
-
-    - role: Akayama, Import and export company of designer shoes 
-      time: September 2016 - December 2016
-      company: France
-      details: |
-             <div style="text-align: justify;"> Data capture (software used : Texas), Handling (receiving and shipping packages, updating and doing inventory), Updating online sites.</div>
-       
 rewards:
     title: Awards and Grants Received
     intro: > 
@@ -163,6 +184,9 @@ rewards:
       # Semester projects for both bachelor and master students in computer science I have designed and supervised during my PhD thesis.
 
     assignments:
+      - title: Capgemini "Pitch Your Project" 2023 - National Winner
+        link:
+
       - title: Hasler 2020 - 6 Months Grant
         link: https://haslerstiftung.ch/en/what-the-hasler-foundation-supports/grants/
         tagline: "Project aiming to study reality perception in VR, AR and MR"
@@ -186,11 +210,51 @@ rewards:
 publications:
     title: Publications
     intro: >
-            List of my publications in chronological order:
+            List of my publications, most recent first:
     papers:
+      - title: "In Search of Lost Attention: A BCI-Based Therapeutical Safari Tour in VR"
+        link: 10.1109/MetroXRAINE62247.2024.10797174
+        authors: Alexandre Delaux, Alix Gouret, Julien Carponcy, <b>Thibault Porssut</b>, Sébastien Rouzé, Florian Waszak, Sylvie Chokron, Solène Le Bars
+        conference: "IEEE International Conference on Metrology for eXtended Reality, Artificial Intelligence and Neural Engineering (MetroXRAINE), 2024"
+
+      - title: "Customizing the Human-Avatar Mapping Based on EEG Error Related Potentials"
+        link: 10.1088/1741-2552/ad2c02
+        authors: Fumiaki Iwane, <b>Thibault Porssut</b>, Olaf Blanke, Ricardo Chavarriaga, José del R. Millán, Bruno Herbelin, Ronan Boulic
+        conference: "Journal of Neural Engineering, 2024"
+
+      - title: "Advancements in Brain-Computer Interfaces for the Rehabilitation of Unilateral Spatial Neglect: A Concise Review"
+        link: 10.3389/fnins.2024.1373377
+        authors: Alix Gouret, Solène Le Bars, <b>Thibault Porssut</b>, Florian Waszak, Sylvie Chokron
+        conference: "Frontiers in Neuroscience, 2024"
+
+      - title: "Low-Contrast SSVEP Stimuli to Improve User Experience of Brain-Computer Interface Involving Virtual Reality"
+        link: 10.1109/MetroXRAINE58569.2023.10405804
+        authors: <b>Thibault Porssut</b>, Alix Gouret, Dmitrii Bryzgalov, Alex Lafont, Sébastien Rouzé, Solène Le Bars
+        conference: "IEEE International Conference on Metrology for eXtended Reality, Artificial Intelligence and Neural Engineering (MetroXRAINE), 2023"
+
+      - title: "EEG Signature of Breaks in Embodiment in VR"
+        link: 10.1371/journal.pone.0282967
+        authors: <b>Thibault Porssut</b>, Fumiaki Iwane, Ricardo Chavarriaga, Olaf Blanke, José del R. Millán, Ronan Boulic, Bruno Herbelin
+        conference: "PLOS ONE, 2023"
+
+      - title: "Designing Brain-Computer Interface for Unilateral Spatial Neglect Rehabilitation through Virtual Reality"
+        link: 10.1016/j.nsa.2023.103848
+        authors: D. Bryzgalov, <b>Thibault Porssut</b>, S. Le Bars
+        conference: "Neuroscience Applied, 2023"
+
+      - title: "Reaching Articular Limits Can Negatively Impact Embodiment in Virtual Reality"
+        link: 10.1371/journal.pone.0255554
+        authors: <b>Thibault Porssut</b>, Olaf Blanke, Bruno Herbelin, Ronan Boulic
+        conference: "PLOS ONE, 2022"
+
+      - title: "Assessing the Impact of Mixed Reality Immersion on Presence and Embodiment"
+        link: 10.1145/3487983.3488304
+        authors: Alexandre Abbey, <b>Thibault Porssut</b>, Bruno Herbelin, Ronan Boulic
+        conference: "ACM Conference on Motion, Interaction and Games (MIG), 2021"
+
       - title: Adapting Virtual Embodiment through Reinforcement Learning
         link: 10.1109/TVCG.2021.3057797
-        authors: <b> Thibault Porssut </b>, Yawen Hou, Bruno Herbelin, Ronan Boulic
+        authors: <b> Thibault Porssut </b>, Yawen Hou, Olaf Blanke, Bruno Herbelin, Ronan Boulic
         conference: "Full Paper in  IEEE Transactions on Visualization and Computer Graphics"
 
 
@@ -216,7 +280,7 @@ publications:
 
       - title: Virtual Zero Gravity Impact on Internal Gravity Model
         link: 10.1109/VR.2017.7892300
-        authors: <b> Thibault Porssut </b>, Bruno Herbelin, Ronan Boulic 
+        authors: <b> Thibault Porssut </b>, Henrique G. Debarba, Elisa Canzoneri, Bruno Herbelin, Ronan Boulic 
         conference: "Poster in IEEE Conference on Virtual Reality and 3D User Interfaces (VR), Los Angeles, US, 2017"
 
       - title: Asymmetric Telecollaboration in Virtual Reality
@@ -268,29 +332,20 @@ projects:
         tagline: "Propose an online immersive relaxation space, which focuses on physical social interactions and offers social-bonding prone indoor and outdoor environments during the COVID-19 Context."
 
 skills:
-    title: Skills &amp; Proficiency
+    title: Skills
 
     toolset:
-      - name: Unity & MS Office
-        level: 100%
+      - name: Computer Vision & Multimodal AI
+        details: Vision-Language-Action (VLA) models, foundation models (LLMs), Transformers, generative AI (diffusion models), imitation learning, reinforcement learning
 
-      - name: Matlab & Data Analysis & Latex & Git 
-        level: 80%
+      - name: Systems & Robotics
+        details: Integration of AI models on robots with ROS/ROS 2 (Reachy, Panda Franka, TurtleBot 4), simulation (MuJoCo, Gazebo, Unity, Envlogger, LeRobot), interactive control, perception pipelines
 
-      - name: Python & Keras & Machine Learning  & GanttProject 
-        level: 70%
+      - name: Software Engineering & MLOps
+        details: Python, C++, PyTorch, FastAPI, SQL, CI/CD (GitLab CI), Docker, Git, unit testing, technical documentation (DocFX)
 
-      - name: C#
-        level: 70%
-      
-      - name: C++
-        level: 40%
-
-      - name: C & Bash/Shell
-        level: 20%
-
-      - name: CATIA & OpenViBE & CATIA & Magma
-        level: 50%
+      - name: XR & Signal Processing
+        details: Unity, C#, VR/AR/MR development, real-time processing of EEG, EMG and motion capture data
 
 footer: >
     Designed with <i class="fas fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a>
