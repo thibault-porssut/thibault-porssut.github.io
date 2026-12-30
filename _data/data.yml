@@ -15,7 +15,7 @@ sidebar:
     email:
     phone:
     website: thibault-porssut.github.io #do not add http://
-    linkedin: thibault-porssut
+    linkedin: porssut
     researchgate: Thibault_Porssut
     github: thibault-porssut
     orcid: 0000-0002-6691-1427
@@ -176,18 +176,6 @@ experiencesAdditional:
       details: |
              <div style="text-align: justify;"> Working in a pair, we implemented an application for  a <a href="https://en.wikipedia.org/wiki/Cave_automatic_virtual_environment" target="_blank">CAVE</a> (Cave automatic virtual environment) and stereoscopic glasses equipped with an eye-tracking system provided by SMI. The goals were to implement a Unity plugin for the glasses and the CAVE, and to use the eye position of the user to reduce motion sickness by blurring everything but  the focus point.</div>
 
-    - role: Internship
-      time: September 2016 - December 2016
-      company: Colas, Construction Company, France
-      details: |
-                <div style="text-align: justify;"> Worked as a construction worker</div>
-
-    - role: Akayama, Import and export company of designer shoes 
-      time: September 2016 - December 2016
-      company: France
-      details: |
-             <div style="text-align: justify;"> Data capture (software used : Texas), Handling (receiving and shipping packages, updating and doing inventory), Updating online sites.</div>
-       
 rewards:
     title: Awards and Grants Received
     intro: > 
