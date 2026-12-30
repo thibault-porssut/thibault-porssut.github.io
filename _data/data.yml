@@ -222,11 +222,51 @@ rewards:
 publications:
     title: Publications
     intro: >
-            List of my publications in chronological order:
+            List of my publications, most recent first:
     papers:
+      - title: "In Search of Lost Attention: A BCI-Based Therapeutical Safari Tour in VR"
+        link: 10.1109/MetroXRAINE62247.2024.10797174
+        authors: Alexandre Delaux, Alix Gouret, Julien Carponcy, <b>Thibault Porssut</b>, Sébastien Rouzé, Florian Waszak, Sylvie Chokron, Solène Le Bars
+        conference: "IEEE International Conference on Metrology for eXtended Reality, Artificial Intelligence and Neural Engineering (MetroXRAINE), 2024"
+
+      - title: "Customizing the Human-Avatar Mapping Based on EEG Error Related Potentials"
+        link: 10.1088/1741-2552/ad2c02
+        authors: Fumiaki Iwane, <b>Thibault Porssut</b>, Olaf Blanke, Ricardo Chavarriaga, José del R. Millán, Bruno Herbelin, Ronan Boulic
+        conference: "Journal of Neural Engineering, 2024"
+
+      - title: "Advancements in Brain-Computer Interfaces for the Rehabilitation of Unilateral Spatial Neglect: A Concise Review"
+        link: 10.3389/fnins.2024.1373377
+        authors: Alix Gouret, Solène Le Bars, <b>Thibault Porssut</b>, Florian Waszak, Sylvie Chokron
+        conference: "Frontiers in Neuroscience, 2024"
+
+      - title: "Low-Contrast SSVEP Stimuli to Improve User Experience of Brain-Computer Interface Involving Virtual Reality"
+        link: 10.1109/MetroXRAINE58569.2023.10405804
+        authors: <b>Thibault Porssut</b>, Alix Gouret, Dmitrii Bryzgalov, Alex Lafont, Sébastien Rouzé, Solène Le Bars
+        conference: "IEEE International Conference on Metrology for eXtended Reality, Artificial Intelligence and Neural Engineering (MetroXRAINE), 2023"
+
+      - title: "EEG Signature of Breaks in Embodiment in VR"
+        link: 10.1371/journal.pone.0282967
+        authors: <b>Thibault Porssut</b>, Fumiaki Iwane, Ricardo Chavarriaga, Olaf Blanke, José del R. Millán, Ronan Boulic, Bruno Herbelin
+        conference: "PLOS ONE, 2023"
+
+      - title: "Designing Brain-Computer Interface for Unilateral Spatial Neglect Rehabilitation through Virtual Reality"
+        link: 10.1016/j.nsa.2023.103848
+        authors: D. Bryzgalov, <b>Thibault Porssut</b>, S. Le Bars
+        conference: "Neuroscience Applied, 2023"
+
+      - title: "Reaching Articular Limits Can Negatively Impact Embodiment in Virtual Reality"
+        link: 10.1371/journal.pone.0255554
+        authors: <b>Thibault Porssut</b>, Olaf Blanke, Bruno Herbelin, Ronan Boulic
+        conference: "PLOS ONE, 2022"
+
+      - title: "Assessing the Impact of Mixed Reality Immersion on Presence and Embodiment"
+        link: 10.1145/3487983.3488304
+        authors: Alexandre Abbey, <b>Thibault Porssut</b>, Bruno Herbelin, Ronan Boulic
+        conference: "ACM Conference on Motion, Interaction and Games (MIG), 2021"
+
       - title: Adapting Virtual Embodiment through Reinforcement Learning
         link: 10.1109/TVCG.2021.3057797
-        authors: <b> Thibault Porssut </b>, Yawen Hou, Bruno Herbelin, Ronan Boulic
+        authors: <b> Thibault Porssut </b>, Yawen Hou, Olaf Blanke, Bruno Herbelin, Ronan Boulic
         conference: "Full Paper in  IEEE Transactions on Visualization and Computer Graphics"
 
 
@@ -252,7 +292,7 @@ publications:
 
       - title: Virtual Zero Gravity Impact on Internal Gravity Model
         link: 10.1109/VR.2017.7892300
-        authors: <b> Thibault Porssut </b>, Bruno Herbelin, Ronan Boulic 
+        authors: <b> Thibault Porssut </b>, Henrique G. Debarba, Elisa Canzoneri, Bruno Herbelin, Ronan Boulic 
         conference: "Poster in IEEE Conference on Virtual Reality and 3D User Interfaces (VR), Los Angeles, US, 2017"
 
       - title: Asymmetric Telecollaboration in Virtual Reality
